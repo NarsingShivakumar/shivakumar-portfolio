@@ -1,0 +1,38 @@
+/* Scoped addition: preserves the existing portfolio palette and layout. */
+.portfolio-more-contributions {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.75rem;
+  padding: 0.45rem 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.83rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.portfolio-more-contributions:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+.portfolio-more-contributions[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+@media (max-height: 850px) {
+  /* Expanded cards must not get trapped behind the following sticky card. */
+  .showcase-card:has(.portfolio-more-contributions[aria-expanded="true"]) {
+    position: relative;
+    top: auto !important;
+  }
+}
+.showcase-card:has(.portfolio-more-contributions[aria-expanded="true"]) {
+  position: relative;
+  top: auto !important;
+}
