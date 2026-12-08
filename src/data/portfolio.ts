@@ -7,7 +7,7 @@ export const profile = {
   email: "narsingshivakumar10@gmail.com",
   linkedin: "https://www.linkedin.com/in/narshingshivakumar/",
   github: "https://github.com/NarsingShivakumar",
-  resume: "/Shivakumar_Narsing_Resume.pdf",
+  resume: "/Shivakumar_Narsing_React_Native_Mobile_Developer_Resume.pdf",
   introduction:
     "I build production mobile applications across healthcare and fintech, specializing in WebRTC telemedicine, Socket.IO real-time communication, digital lending, secure payments, native Android SDKs, medical IoT and offline-first architecture.",
 };
