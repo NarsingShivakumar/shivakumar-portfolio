@@ -524,19 +524,28 @@ export default function App() {
             <Reveal>
               <div className="project-extra">
                 <span>
-                  <Activity size={24} />
+                  <Github size={24} />
                 </span>
+
                 <div>
-                  <small>ANOTHER BUILD / OPEN SOURCE</small>
-                  <h3>Tapza Care</h3>
-                  <p>React Native healthcare app project on GitHub.</p>
+                  <small>OPEN SOURCE / ENGINEERING PORTFOLIO</small>
+
+                  <h3>Explore My GitHub Repositories</h3>
+
+                  <p>
+                    Explore my projects, mobile application architectures,
+                    React Native implementations, backend integrations,
+                    reusable components and engineering experiments.
+                  </p>
                 </div>
+
                 <a
-                  href="https://github.com/NarsingShivakumar/tapza-care-healthcare-react-native"
+                  href={`${profile.github}?tab=repositories`}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  View repository <ArrowUpRight size={18} />
+                  View repositories
+                  <ArrowUpRight size={18} />
                 </a>
               </div>
             </Reveal>
